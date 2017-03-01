@@ -12,3 +12,14 @@ In order to start with this project you will only need Netbeans 8.1 and cafe-tem
 1. Once the build process has finished right click on cafe.web -> click on Run.
 
 If everything went well a new tab should appear in you web browser running your web application.
+
+Pending tasks:
+
+Fix spelling issues. Some clases, files and directories still have an improper spelling or some words in Spanish.
+
+Features:
+
+Create account.
+Login.
+Delete users (accounts).
+
