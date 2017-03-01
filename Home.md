@@ -13,6 +13,8 @@ In order to start with this project you will only need Netbeans 8.1 and cafe-tem
 
 If everything went well a new tab should appear in you web browser running your web application.
 
+![](https://4.bp.blogspot.com/-2e6G35oHv_E/WLZT6XExnxI/AAAAAAAAUog/VtXqd7-mHX4dBceQIXn9MyGpdqh0mT1-gCLcB/s1600/Captura%2Bde%2Bpantalla%2B2017-02-28%2Ba%2Bla%2528s%2529%2B22.52.35.png)
+
 Pending tasks:
 
 Fix spelling issues. Some clases, files and directories still have an improper spelling or some words in Spanish.
